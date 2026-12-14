@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rajalakshmi R – Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap">
+<style>
+:root{--bg:#fff;--soft:#f5f3f0;--ink:#111;--muted:#5b5b5b;--primary:#f26a21;--line:#d9d5cf;--chip:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111;--soft:#1b1b1b;--ink:#f3f1ee;--muted:#a9a49d;--line:#333;--chip:#262626;color-scheme:dark}}
+:root{box-sizing:border-box}
+html{scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:18px;line-height:1.6}
+.c{max-width:1200px;margin:0 auto;padding:0 24px}
+h1{font-size:clamp(44px,7vw,84px);line-height:1.05;margin:0;font-weight:500;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,48px);margin:0;font-weight:500}
+h3{font-size:clamp(30px,4vw,44px);margin:0;font-weight:600;line-height:1.1}
+p{margin:0;color:var(--muted)}
+nav{padding:28px 0;display:flex;align-items:center;gap:20px}
+.logo{width:58px;height:58px;border-radius:50%;display:block}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--primary);border-radius:999px;color:var(--ink);text-decoration:none;font-size:19px;font-weight:500;transition:.25s}
+.btn:hover{background:var(--primary);color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:50px 0 90px}
+.hero p{max-width:480px;margin-top:22px}
+.wave{display:inline-block;animation:w 2s infinite;transform-origin:70% 70%}
+@keyframes w{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%,40%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+.photo{display:block;width:100%;max-width:460px;aspect-ratio:1/1;object-fit:cover;object-position:center top;border-radius:50%;margin-left:auto;box-shadow:0 0 0 14px var(--soft)}
+.bar{border-top:1px solid var(--line)}
+.bar .c{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.bar a{color:var(--ink);text-decoration:none;font-size:19px}.bar a:hover{color:var(--primary)}
+.sec{padding:80px 0}.soft{background:var(--soft)}
+.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:26px;margin-bottom:50px}
+.hd b{color:var(--primary);font-weight:400;font-size:20px}
+.about{display:grid;grid-template-columns:280px 1fr;gap:50px;align-items:start}
+img.portrait{width:100%;aspect-ratio:303/440;object-fit:cover;object-position:center top;border-radius:140px 140px 12px 12px;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:36px 0;border-bottom:1px solid var(--line);margin-bottom:30px}
+.stats p{color:var(--ink);font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chip{background:var(--chip);padding:10px 20px;border-radius:999px;font-size:18px;color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:28px;padding-bottom:44px}
+.row h4{margin:6px 0 0;font-weight:400;font-size:20px;color:var(--muted)}
+.row .m{border-left:1px solid var(--line);padding-left:24px;position:relative}
+.row .m::before{content:"";position:absolute;left:-7px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:1px solid var(--primary)}
+.row .m span{color:var(--ink);font-size:20px}
+.ph{opacity:.7;font-style:italic}
+.edu{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+.card{background:var(--soft);border-radius:14px;padding:26px;margin-bottom:18px}
+.card h4{margin:0 0 4px;font-size:22px;font-weight:500}
+.works{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.w{background:var(--bg);border-radius:14px;overflow:hidden}
+.w .t{aspect-ratio:16/10;background:linear-gradient(135deg,var(--primary),#ffb48a);display:grid;place-items:center;color:#fff;font-size:44px;font-weight:600}
+.w div:last-child{padding:20px 24px}.w h4{margin:0 0 4px;font-size:22px;font-weight:500}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.contact h3{font-size:clamp(34px,5vw,58px)}
+footer{padding:50px 0;text-align:center}
+footer .l{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+footer .l hr{flex:1;border:0;border-top:1px solid var(--ink)}
+footer .logo{width:48px;height:48px}
+@media(max-width:820px){
+  .hero,.about,.edu,.contact,.works{grid-template-columns:1fr}
+  .photo{margin:0 auto}
+  img.portrait{display:none}
+  .row{grid-template-columns:1fr;gap:8px}.row .m{padding-left:20px}
+  .sec{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="c">
+  <nav>
+    <img class="logo" alt="Rajalakshmi R logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23111111'/%3E%3Ctext x='50' y='69' font-size='58' font-family='Arial,Helvetica,sans-serif' font-weight='600' text-anchor='middle' fill='%23ffffff'%3ER%3C/text%3E%3Ccircle cx='77' cy='25' r='7' fill='%23f26a21'/%3E%3C/svg%3E">
+    <a class="btn" href="#contact">Get in touch</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="c hero">
+    <div>
+      <h1>I'm Rajalakshmi R <span class="wave">👋</span></h1>
+      <h1>BCA Student</h1>
+      <p>Computer applications student building a foundation in technology and always learning something new. Welcome to my portfolio.</p>
+    </div>
+    <img class="photo" src="./Resume_files/raja.jpg" alt="Rajalakshmi R">
+  </section>
+
+  <div class="bar"><div class="c">
+    <div><a href="#about">About</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#works">Works</a></div>
+    <div><a href="https://www.linkedin.com/in/rajalakshmi-r-ab292140b/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  </div></div>
+
+  <!-- ABOUT -->
+  <section class="sec soft" id="about"><div class="c">
+    <div class="hd"><h2>About Me</h2><b>( 01 )</b></div>
+    <div class="about">
+      <img class="portrait" src="./Resume_files/raja.jpg" alt="Rajalakshmi R">
+      <div>
+        <p style="color:var(--ink)">I'm a Bachelor of Computer Applications (BCA) student who enjoys understanding how software works and turning ideas into small, practical projects. I'm eager to grow my skills, collaborate with others and take on new challenges.</p>
+        <div class="stats">
+          <div><h3>BCA</h3><p>Degree pursuing</p></div>
+          <div><h3>03</h3><p>Languages spoken</p></div>
+          <div><h3>∞</h3><p>Curiosity to learn</p></div>
+        </div>
+        <div class="chips"><p style="color:var(--ink);margin-right:8px">Language</p><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Malayalam</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- EXPERIENCE -->
+  <section class="sec" id="experience"><div class="c">
+    <div class="hd"><h2>Experience</h2><b>( 02 )</b></div>
+    <div class="row">
+      <div><h3>Year</h3><h4 class="ph">Role / Internship</h4></div>
+      <div class="m"><span class="ph">Organisation</span><p>Type</p></div>
+      <p class="ph">Describe what you did and what you learned here. Add more rows as you gain experience.</p>
+    </div>
+  </div></section>
+
+  <!-- EDUCATION & SKILLS -->
+  <section class="sec" id="skills" style="border-top:1px solid var(--line)"><div class="c">
+    <div class="hd"><h2>Education &amp; Skills</h2><b>( 03 )</b></div>
+    <div class="edu">
+      <div><div class="card"><h4>Bachelor of Computer Applications (BCA)</h4><p>Currently pursuing</p><p class="ph">College / University · Years</p></div></div>
+      <div class="chips"><span class="chip ph">Skill 1</span><span class="chip ph">Skill 2</span><span class="chip ph">Skill 3</span><span class="chip ph">Skill 4</span><span class="chip ph">Skill 5</span><span class="chip ph">Skill 6</span></div>
+    </div>
+  </div></section>
+
+  <!-- WORKS -->
+  <section class="sec soft" id="works"><div class="c">
+    <div class="hd"><h2>Latest Works</h2><b>( 04 )</b></div>
+    <div class="works">
+      <div class="w"><div class="t">01</div><div><h4 class="ph">Project title</h4><p class="ph">Short description of the project and the tools used.</p></div></div>
+      <div class="w"><div class="t">02</div><div><h4 class="ph">Project title</h4><p class="ph">Short description of the project and the tools used.</p></div></div>
+    </div>
+  </div></section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact"><div class="c">
+    <div class="hd"><h2>Contact Me</h2><b>( 05 )</b></div>
+    <div class="contact">
+      <h3>Let’s connect and build something together.</h3>
+      <div style="text-align:right"><a class="btn" href="https://www.linkedin.com/in/rajalakshmi-r-ab292140b/" target="_blank" rel="noopener">Message on LinkedIn ↗</a></div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="c">
+  <div class="l">
+    <hr>
+    <img class="logo" alt="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23111111'/%3E%3Ctext x='50' y='69' font-size='58' font-family='Arial,Helvetica,sans-serif' font-weight='600' text-anchor='middle' fill='%23ffffff'%3ER%3C/text%3E%3Ccircle cx='77' cy='25' r='7' fill='%23f26a21'/%3E%3C/svg%3E">
+    <hr>
+  </div>
+  <p>© 2026 Rajalakshmi R</p>
+</footer>
+
+</body>
+</html>
